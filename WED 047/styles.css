@@ -1,0 +1,303 @@
+/* ==========================================================================
+   styles.css - มหาวิทยาลัยทักษิณ (สาขาวิทยาการคอมพิวเตอร์)
+   รายวิชา: 0214321 Web Application Development
+   นิสิต: ภัทรพงค์ ทองยิ่งมาก (6720210047)
+   ========================================================================== */
+
+/* การตั้งค่าพื้นฐานและ Reset เผื่อสำหรับทุก Browser */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Sarabun', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    background-color: #f0f4f8; /* พื้นหลังสีฟ้าอมเทาอ่อน ดูสะอาดตา */
+    color: #2d3748;
+}
+
+/* ส่วนหัวหน้าเว็บ (Header) */
+header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); /* ไล่เฉดสีน้ำเงินหรูหรา */
+    color: #ffffff;
+    text-align: center;
+    padding: 3rem 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    border-radius: 50%; /* ทำรูปโปรไฟล์เป็นวงกลม */
+    border: 4px solid #ffffff;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+    object-fit: cover;
+}
+
+header img:hover {
+    transform: scale(1.05); /* เอฟเฟกต์ซูมเมื่อเอาเมาส์มาวาง */
+}
+
+header h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-top: 1.5rem;
+    letter-spacing: 0.5px;
+}
+
+header h2 {
+    font-size: 1.1rem;
+    font-weight: 300;
+    color: #bfdbfe;
+    margin-top: 0.5rem;
+}
+
+/* เมนูนำทาง (Navigation) */
+nav {
+    margin-top: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    border-radius: 9999px;
+    backdrop-filter: blur(4px);
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    margin: 0 12px;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #93c5fd; /* เปลี่ยนสีเมื่อ hover */
+    text-decoration: underline;
+}
+
+/* เส้นคั่น */
+hr {
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+    margin: 0;
+}
+
+/* เนื้อหาหลัก (Main) */
+main {
+    max-width: 850px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+/* การตกแต่งแต่ละ Section */
+section {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #3b82f6; /* เพิ่มแถบสีน้ำเงินแนวตั้งด้านซ้ายของแต่ละหัวข้อ */
+}
+
+section h2 {
+    color: #1e3a8a;
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #edf2f7;
+}
+
+section p {
+    margin-bottom: 1rem;
+    color: #4a5568;
+}
+
+/* ตกแต่งส่วนเน้นคำและข้อความพิเศษ */
+strong {
+    color: #1a202c;
+}
+
+mark {
+    background-color: #fef3c7;
+    color: #d97706;
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+address {
+    font-style: normal;
+    background-color: #f8fafc;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+address a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+address a:hover {
+    text-decoration: underline;
+}
+
+blockquote {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: #f8fafc;
+    border-left: 4px solid #94a3b8;
+    color: #64748b;
+    font-style: italic;
+}
+
+/* ส่วนของทักษะ (Lists) */
+h3 {
+    color: #2d3748;
+    font-size: 1.15rem;
+    margin: 1.25rem 0 0.5rem 0;
+}
+
+ul {
+    list-style-position: inside;
+    margin-left: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+ul li {
+    color: #4a5568;
+    margin-bottom: 0.25rem;
+}
+
+/* ตกแต่งตารางผลการเรียน */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    border-radius: 8px;
+    overflow: hidden; /* เพื่อให้ขอบมนทำงานสมบูรณ์ */
+    border: 1px solid #e2e8f0;
+}
+
+th, td {
+    padding: 1rem;
+    text-align: left;
+}
+
+th {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tr {
+    transition: background-color 0.2s ease;
+}
+
+tr:nth-child(even) {
+    background-color: #f8fafc; /* ทำสลับสีแถวตารางให้ดูง่าย (Zebra Stripe) */
+}
+
+tr:hover {
+    background-color: #edf2f7; /* ไฮไลท์แถวเมื่อเมาส์ชี้ */
+}
+
+td {
+    color: #4a5568;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 0.95rem;
+}
+
+/* ตกแต่งฟอร์มติดต่อ (Form & Inputs) */
+form {
+    margin-top: 1.5rem;
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #4a5568;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 0.35rem;
+    margin-bottom: 1.25rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: #334155;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15); /* แสงเรืองรอบๆ ช่องกรอกเมื่อกดเลือก */
+}
+
+button[type="submit"] {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+/* ลิงก์โซเชียลมีเดีย */
+section p a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+section p a:hover {
+    text-decoration: underline;
+}
+
+/* ส่วนท้ายหน้าเว็บ (Footer) */
+footer {
+    background-color: #0f172a; /* สีเทาเข้มเกือบดำ ดูพรีเมียม */
+    color: #94a3b8;
+    text-align: center;
+    padding: 2rem 1.5rem;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer a {
+    color: #3b82f6;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    color: #60a5fa;
+    text-decoration: underline;
+}
